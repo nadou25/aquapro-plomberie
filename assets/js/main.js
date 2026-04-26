@@ -2,27 +2,11 @@
 (function () {
   'use strict';
 
-  // ============== Theme toggle ==============
-  const STORAGE_KEY = 'aquapro-theme';
-  const root = document.documentElement;
-
-  function applyTheme(theme) {
-    root.setAttribute('data-theme', theme);
-    try { localStorage.setItem(STORAGE_KEY, theme); } catch (e) {}
-    document.querySelectorAll('[data-theme-icon]').forEach((el) => {
-      el.textContent = theme === 'dark' ? '\u2600' : '\u263D';
-    });
-  }
-
-  const saved = (() => { try { return localStorage.getItem(STORAGE_KEY); } catch (e) { return null; } })();
-  const prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
-  applyTheme(saved || (prefersDark ? 'dark' : 'light'));
-
+  // ============== Dark theme only ==============
+  document.documentElement.setAttribute('data-theme', 'dark');
+  try { localStorage.setItem('aquapro-theme', 'dark'); } catch (e) {}
   document.querySelectorAll('[data-theme-toggle]').forEach((btn) => {
-    btn.addEventListener('click', () => {
-      const next = root.getAttribute('data-theme') === 'dark' ? 'light' : 'dark';
-      applyTheme(next);
-    });
+    btn.style.display = 'none';
   });
 
   // ============== Mobile nav ==============
