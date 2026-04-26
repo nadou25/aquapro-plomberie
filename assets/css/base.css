@@ -1,0 +1,135 @@
+/* AquaPro - Base */
+html {
+  color-scheme: light dark;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+  font-optical-sizing: auto;
+  font-synthesis: none;
+}
+
+body {
+  font-family: var(--font-body);
+  font-size: var(--fs-base);
+  line-height: var(--leading-body);
+  letter-spacing: var(--tracking-body);
+  color: var(--ink);
+  background: var(--bg);
+  min-height: 100vh;
+  transition: background-color var(--transition), color var(--transition);
+  font-feature-settings: "kern" 1, "liga" 1, "calt" 1, "ss01" 1, "ss03" 1, "cv11" 1;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-display);
+  font-weight: 600;
+  line-height: var(--leading-display);
+  letter-spacing: var(--tracking-h2);
+  color: var(--ink);
+  text-wrap: balance;
+}
+h1 { font-size: var(--fs-3xl); letter-spacing: var(--tracking-h1); line-height: var(--leading-display); }
+h2 { font-size: var(--fs-2xl); letter-spacing: var(--tracking-h2); line-height: var(--leading-tight); }
+h3 { font-size: var(--fs-xl);  letter-spacing: var(--tracking-h3); line-height: var(--leading-tight); }
+h4 { font-size: var(--fs-lg);  letter-spacing: var(--tracking-h4); line-height: var(--leading-snug); }
+
+.display, .hero h1, .hero-cinema h1 {
+  font-size: var(--fs-display);
+  letter-spacing: var(--tracking-display);
+  line-height: var(--leading-display);
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--fs-xs);
+  letter-spacing: var(--tracking-eyebrow);
+  text-transform: uppercase;
+  color: var(--accent);
+  font-weight: 500;
+  font-feature-settings: "kern" 1, "tnum" 1;
+}
+
+.serif { font-family: var(--font-serif); font-style: italic; font-weight: 400; letter-spacing: -0.005em; }
+
+p {
+  color: var(--ink-soft);
+  line-height: var(--leading-body);
+  text-wrap: pretty;
+  hyphens: auto;
+  -webkit-hyphens: auto;
+}
+.lead { font-size: var(--fs-md); color: var(--ink-soft); line-height: 1.55; max-width: 60ch; text-wrap: pretty; }
+.muted { color: var(--muted); }
+
+/* Tabular numerals — prices, stats, tables */
+.price, .stat-num, .pricing-amount, .tabular,
+.tarifs-price, .pricing-pro-amount, .stat-pro-num,
+table td, table th, time {
+  font-variant-numeric: tabular-nums lining-nums;
+  font-feature-settings: "tnum" 1, "lnum" 1, "kern" 1;
+}
+
+/* Editorial italic em — serif accent */
+em {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: -0.005em;
+}
+
+/* Blockquote — editorial */
+blockquote {
+  font-family: var(--font-serif);
+  font-style: italic;
+  font-size: var(--fs-lg);
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  quotes: "\201C" "\201D" "\2018" "\2019";
+}
+
+/* Selection */
+::selection { background: var(--accent); color: #fff; }
+
+/* Skip link */
+.skip-link {
+  position: absolute; top: -100px; left: 16px;
+  background: var(--ink); color: var(--bg); padding: 12px 18px;
+  border-radius: var(--radius); font-weight: 600;
+  transition: top 200ms ease;
+  z-index: 9999;
+}
+.skip-link:focus { top: 16px; }
+
+/* Conteneur */
+.container {
+  width: 100%; max-width: var(--container);
+  margin: 0 auto; padding: 0 var(--space-5);
+}
+.container-narrow { max-width: var(--container-narrow); margin: 0 auto; padding: 0 var(--space-5); }
+
+/* Sections */
+.section { padding: var(--space-12) 0; }
+.section-sm { padding: var(--space-8) 0; }
+.section-lg { padding: var(--space-16) 0; }
+
+/* Divider */
+.divider { height: 1px; background: var(--line); border: 0; margin: 0; }
+
+/* Utilitaires */
+.text-center { text-align: center; }
+.flex { display: flex; }
+.gap-2 { gap: var(--space-2); }
+.gap-3 { gap: var(--space-3); }
+.gap-4 { gap: var(--space-4); }
+.gap-5 { gap: var(--space-5); }
+.items-center { align-items: center; }
+.justify-between { justify-content: space-between; }
+.flex-wrap { flex-wrap: wrap; }
+.hidden { display: none; }
+
+@media (max-width: 768px) {
+  .hide-mobile { display: none !important; }
+}
+@media (min-width: 769px) {
+  .show-mobile { display: none !important; }
+}

@@ -1,0 +1,17 @@
+{
+  "name": "AquaPro Plomberie",
+  "short_name": "AquaPro",
+  "description": "Plombier certifié RGE Qualibat — dépannage 24/7 à Paris & Île-de-France",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FAF7F2",
+  "theme_color": "#0E7490",
+  "lang": "fr",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%2314110D'/%3E%3Cpath d='M96 42c18 24 36 42 36 66a36 36 0 11-72 0c0-24 18-42 36-66z' fill='%23FF5B2E'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}

@@ -1,0 +1,129 @@
+/* AquaPro - Design Tokens
+   Inspire de la palette "Aqua Solution" : charbon profond + accent corail
+   Adapte au metier de plombier (urgence, fiabilite, modernite) */
+
+:root {
+  /* Palette principale — off-white warm + ink soft (réduit fatigue oculaire) */
+  --bg: #FAFAF7;
+  --bg-elev: #FFFFFF;
+  --surface: #F4F2EE;
+  --ink: #1F1F1F;
+  --ink-soft: #2A2A2A;
+  --muted: #8B8680;
+  --line: rgba(34, 30, 26, 0.08);
+  --line-strong: rgba(34, 30, 26, 0.14);
+  --paper: #F2EBDC;
+  --ink-deep: #0A0908;
+
+  /* Accent unique — aqua deep, métier plombier, doux pour les yeux */
+  --accent: #0E7490;
+  --accent-hover: #0C5C73;
+  --accent-soft: #CFFAFE;
+  --accent-ink: #042F3C;
+  --gold: #C89E5C;
+  --teal-deep: #0E3B43;
+
+  /* Bleu eau (secondaire) */
+  --aqua: #1E6E8E;
+  --aqua-soft: #EAF2F5;
+
+  /* Etats */
+  --success: #2D7A4F;
+  --warning: #C68A1A;
+  --danger: #B5321B;
+
+  /* Typographie — Cal Sans display, Inter body, Instrument Serif italic accent */
+  --font-display: 'Cal Sans', 'Inter', system-ui, sans-serif;
+  --font-serif: 'Instrument Serif', 'Iowan Old Style', Georgia, serif;
+  --font-body: 'Inter', system-ui, -apple-system, 'Segoe UI', sans-serif;
+  --font-mono: 'JetBrains Mono', 'SF Mono', 'Cascadia Code', 'Courier New', monospace;
+
+  /* Tracking (letter-spacing) — Cal.com inspired */
+  --tracking-display: -0.035em;
+  --tracking-h1:      -0.03em;
+  --tracking-h2:      -0.025em;
+  --tracking-h3:      -0.02em;
+  --tracking-h4:      -0.015em;
+  --tracking-body:    -0.005em;
+  --tracking-eyebrow:  0.14em;
+
+  /* Leading (line-height) */
+  --leading-display: 1.02;
+  --leading-tight:   1.1;
+  --leading-snug:    1.3;
+  --leading-body:    1.65;
+  --leading-loose:   1.75;
+
+  /* Ombres Cal.com — ring + soft + contact (multi-layer) */
+  --elev-card: 0 1px 5px -4px rgba(19, 19, 22, 0.7), 0 0 0 1px rgba(34, 42, 53, 0.08), 0 4px 8px rgba(34, 42, 53, 0.05);
+  --elev-card-hover: 0 2px 8px -4px rgba(19, 19, 22, 0.5), 0 0 0 1px rgba(34, 42, 53, 0.12), 0 12px 24px rgba(34, 42, 53, 0.08);
+  --elev-flat: 0 0 0 1px rgba(34, 42, 53, 0.08);
+  --elev-soft: 0 4px 8px rgba(34, 42, 53, 0.05);
+
+  /* Echelle typographique fluide */
+  --fs-xs: clamp(0.75rem, 0.72rem + 0.15vw, 0.8125rem);
+  --fs-sm: clamp(0.875rem, 0.84rem + 0.18vw, 0.9375rem);
+  --fs-base: 1rem;
+  --fs-md: clamp(1.0625rem, 1.02rem + 0.22vw, 1.125rem);
+  --fs-lg: clamp(1.25rem, 1.18rem + 0.35vw, 1.4375rem);
+  --fs-xl: clamp(1.5rem, 1.4rem + 0.5vw, 1.875rem);
+  --fs-2xl: clamp(2rem, 1.8rem + 1vw, 2.625rem);
+  --fs-3xl: clamp(2.625rem, 2.3rem + 1.6vw, 3.75rem);
+  --fs-display: clamp(3rem, 2.4rem + 3vw, 5.5rem);
+
+  /* Espacements (echelle 4px) */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-5: 1.5rem;
+  --space-6: 2rem;
+  --space-8: 3rem;
+  --space-10: 4rem;
+  --space-12: 6rem;
+  --space-16: 8rem;
+  --space-20: 10rem;
+
+  /* Rayons */
+  --radius-sm: 6px;
+  --radius: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+  --radius-pill: 999px;
+
+  /* Ombres legacy (compat) */
+  --shadow-sm: 0 1px 2px rgba(20, 17, 13, 0.06);
+  --shadow: var(--elev-card);
+  --shadow-lg: 0 12px 32px rgba(20, 17, 13, 0.10);
+  --shadow-xl: 0 24px 60px rgba(20, 17, 13, 0.14);
+
+  /* Conteneur */
+  --container: 1240px;
+  --container-narrow: 880px;
+
+  /* Transitions */
+  --ease: cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast: 150ms var(--ease);
+  --transition: 250ms var(--ease);
+  --transition-slow: 450ms var(--ease);
+
+  /* Header */
+  --header-height: 72px;
+}
+
+/* Theme sombre — Cal.com inverted */
+[data-theme="dark"] {
+  --bg: #0A0908;
+  --bg-elev: #141414;
+  --surface: #1C1C1C;
+  --ink: #F5F1EA;
+  --ink-soft: #FFFFFF;
+  --muted: #898989;
+  --line: rgba(245, 241, 234, 0.08);
+  --line-strong: rgba(245, 241, 234, 0.16);
+  --accent-soft: #0C3A47;
+  --aqua-soft: #14323E;
+  --elev-card: 0 1px 5px -4px rgba(0, 0, 0, 0.8), 0 0 0 1px rgba(245, 241, 234, 0.08), 0 4px 8px rgba(0, 0, 0, 0.3);
+  --elev-card-hover: 0 2px 8px -4px rgba(0, 0, 0, 0.6), 0 0 0 1px rgba(245, 241, 234, 0.14), 0 12px 24px rgba(0, 0, 0, 0.4);
+  --elev-flat: 0 0 0 1px rgba(245, 241, 234, 0.08);
+}
