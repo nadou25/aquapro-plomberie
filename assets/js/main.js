@@ -55,6 +55,19 @@
     });
   });
 
+  // ============== Hero video fade-in (no poster flash) ==============
+  const heroVideo = document.getElementById('hero-video');
+  if (heroVideo) {
+    const showVideo = () => heroVideo.classList.add('is-ready');
+    if (heroVideo.readyState >= 3) {
+      showVideo();
+    } else {
+      heroVideo.addEventListener('canplay', showVideo, { once: true });
+      heroVideo.addEventListener('playing', showVideo, { once: true });
+      setTimeout(showVideo, 1500);
+    }
+  }
+
   // ============== Reveal on scroll ==============
   if ('IntersectionObserver' in window) {
     const io = new IntersectionObserver((entries) => {

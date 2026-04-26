@@ -78,7 +78,10 @@ body::before {
   animation: heroZoom 26s var(--ease) both;
   transform: scale(1.08);
   transform-origin: center 40%;
+  opacity: 0;
+  transition: opacity 600ms var(--ease);
 }
+.hero-cinema-bg video.is-ready { opacity: 1; }
 
 /* Vignette cinema + lecture texte + masques anti-watermark coins bas */
 .hero-cinema-bg::after {
