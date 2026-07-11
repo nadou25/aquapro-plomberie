@@ -29,7 +29,7 @@ PAGES["about.html"] = dict(
     description="Découvrez AquaPro : 15 plombiers salariés, certifiés RGE Qualibat, au service de Paris depuis 2013. Notre histoire, nos valeurs, nos engagements.",
     nav="about",
     body="""
-<section class="page-hero-editorial" style="--page-photo: url('assets/images/studio-team.webp');">
+<section class="page-hero-editorial" style="--page-photo: url('assets/images/studio-team-v2.webp');">
   <div class="container">
     <nav class="breadcrumb-pro"><a href="index.html">Accueil</a><span class="sep">/</span><span class="current">À propos</span></nav>
     <div class="eyebrow-line">Notre agence</div>
@@ -622,7 +622,7 @@ PAGES["portfolio.html"] = dict(
     description="Galerie de nos réalisations : rénovations salle de bain, installations chauffe-eau, plomberie immeubles. Plus de 200 chantiers livrés à Paris.",
     nav="portfolio",
     body="""
-<section class="page-hero-editorial" style="--page-photo: url('assets/images/portfolio-hero.webp');">
+<section class="page-hero-editorial" style="--page-photo: url('assets/images/service-bathroom-v2.webp');">
   <div class="container">
     <nav class="breadcrumb-pro"><a href="index.html">Accueil</a><span class="sep">/</span><span class="current">Réalisations</span></nav>
     <div class="eyebrow-line">Portfolio</div>

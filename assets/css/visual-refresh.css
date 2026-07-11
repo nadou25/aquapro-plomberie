@@ -8,13 +8,13 @@
   --refresh-cyan-deep: #0e7490;
   --refresh-warm: #ffd9a8;
   --refresh-line: rgba(255, 248, 236, 0.14);
-  --img-plumber-close: url("../images/service-emergency.webp");
-  --img-pipe-work: url("../images/service-leak.webp");
-  --img-boiler-work: url("../images/service-heater.webp");
-  --img-water-heater: url("../images/service-tap.webp");
-  --img-bathroom-pro: url("../images/service-bathroom.webp");
-  --img-manifold: url("../images/service-drain.webp");
-  --img-team-pro: url("../images/studio-team.webp");
+  --img-plumber-close: url("../images/service-emergency-v2.webp");
+  --img-pipe-work: url("../images/service-leak-v2.webp");
+  --img-boiler-work: url("../images/service-heater-v2.webp");
+  --img-water-heater: url("../images/service-tap-v2.webp");
+  --img-bathroom-pro: url("../images/service-bathroom-v2.webp");
+  --img-manifold: url("../images/service-drain-v2.webp");
+  --img-team-pro: url("../images/studio-team-v2.webp");
   --photo-plumber: var(--img-plumber-close);
   --photo-pipes: var(--img-pipe-work);
   --photo-boiler: var(--img-boiler-work);
@@ -34,11 +34,11 @@ body {
 }
 
 body[data-active-nav="portfolio"] .page-hero-editorial {
-  --page-photo: url("../images/portfolio-hero.webp") !important;
+  --page-photo: url("../images/service-bathroom-v2.webp") !important;
 }
 
 body[data-active-nav="about"] .page-hero-editorial {
-  --page-photo: url("../images/studio-team.webp") !important;
+  --page-photo: url("../images/studio-team-v2.webp") !important;
 }
 
 h1,
@@ -103,7 +103,7 @@ h6,
 }
 
 .hero-cinema-bg {
-  background: #071117 url("../images/hero-poster.webp") center / cover no-repeat;
+  background: #071117 url("../images/hero-v2.webp") center / cover no-repeat;
 }
 
 .hero-cinema-bg::after {
@@ -345,12 +345,12 @@ h6,
   background-size: cover;
 }
 
-.project-photo-1 { background-image: url("../images/service-bathroom.webp"); }
-.project-photo-2 { background-image: url("../images/service-heater.webp"); }
-.project-photo-3 { background-image: url("../images/service-leak.webp"); }
-.project-photo-4 { background-image: url("../images/service-drain.webp"); }
-.project-photo-5 { background-image: url("../images/service-tap.webp"); }
-.project-photo-6 { background-image: url("../images/portfolio-hero.webp"); }
+.project-photo-1 { background-image: url("../images/service-bathroom-v2.webp"); }
+.project-photo-2 { background-image: url("../images/service-heater-v2.webp"); }
+.project-photo-3 { background-image: url("../images/service-leak-v2.webp"); }
+.project-photo-4 { background-image: url("../images/service-drain-v2.webp"); }
+.project-photo-5 { background-image: url("../images/service-tap-v2.webp"); }
+.project-photo-6 { background-image: url("../images/service-emergency-v2.webp"); }
 
 .float-chip-whatsapp {
   right: 18px;
