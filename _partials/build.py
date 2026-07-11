@@ -29,7 +29,7 @@ PAGES["about.html"] = dict(
     description="Découvrez AquaPro : 15 plombiers salariés, certifiés RGE Qualibat, au service de Paris depuis 2013. Notre histoire, nos valeurs, nos engagements.",
     nav="about",
     body="""
-<section class="page-hero-editorial" style="--page-photo: url('https://images.pexels.com/photos/8486920/pexels-photo-8486920.jpeg?auto=compress&cs=tinysrgb&w=2000');">
+<section class="page-hero-editorial" style="--page-photo: url('assets/images/studio-team.webp');">
   <div class="container">
     <nav class="breadcrumb-pro"><a href="index.html">Accueil</a><span class="sep">/</span><span class="current">À propos</span></nav>
     <div class="eyebrow-line">Notre agence</div>
@@ -622,7 +622,7 @@ PAGES["portfolio.html"] = dict(
     description="Galerie de nos réalisations : rénovations salle de bain, installations chauffe-eau, plomberie immeubles. Plus de 200 chantiers livrés à Paris.",
     nav="portfolio",
     body="""
-<section class="page-hero-editorial" style="--page-photo: url('https://images.pexels.com/photos/6585758/pexels-photo-6585758.jpeg?auto=compress&cs=tinysrgb&w=2000');">
+<section class="page-hero-editorial" style="--page-photo: url('assets/images/portfolio-hero.webp');">
   <div class="container">
     <nav class="breadcrumb-pro"><a href="index.html">Accueil</a><span class="sep">/</span><span class="current">Réalisations</span></nav>
     <div class="eyebrow-line">Portfolio</div>
@@ -635,9 +635,7 @@ PAGES["portfolio.html"] = dict(
   <div class="container">
     <div class="grid grid-3">
 """ + "\n".join(f"""      <article class="blog-card" data-reveal>
-        <div class="blog-thumb" style="background: linear-gradient(135deg, {bg1}, {bg2});">
-          <svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="1.5"><path d="{icon}"/></svg>
-        </div>
+        <div class="blog-thumb project-photo project-photo-{photo}" role="img" aria-label="{title}"></div>
         <div class="blog-body">
           <div class="blog-meta"><span>{cat}</span><span>•</span><span>{place}</span></div>
           <h3>{title}</h3>
@@ -647,31 +645,31 @@ PAGES["portfolio.html"] = dict(
             <span class="tag">Budget : {budget}</span>
           </div>
         </div>
-      </article>""" for cat, place, title, desc, duration, budget, bg1, bg2, icon in [
+      </article>""" for cat, place, title, desc, duration, budget, bg1, bg2, icon, photo in [
         ("Rénovation SDB", "Paris 11e", "Salle de bain Haussmannien — 6 m²",
          "Dépose totale, création évacuation, douche italienne carrelée, mitigeur thermostatique Hansgrohe.",
          "3 semaines", "5 800 € TTC", "#0E7490", "#0C5C73",
-         "M3 12h3l3-9 4 18 3-9h4"),
+         "M3 12h3l3-9 4 18 3-9h4", "1"),
         ("Chauffe-eau", "Boulogne", "Remplacement ballon 300 L collectif",
          "Dépose ancien ballon Atlantic 200 L, fourniture + pose ballon 300 L thermodynamique. Aide CEE.",
          "1 jour", "1 890 € TTC", "#1E6E8E", "#14323E",
-         "M6 3h12v18H6zM9 7h6M9 11h6"),
+         "M6 3h12v18H6zM9 7h6M9 11h6", "2"),
         ("Recherche fuite", "Levallois", "Fuite encastrée infiltration plafond",
          "Détection caméra thermique + gaz traceur. Localisation au mm près. Aucun mur démoli.",
          "2 heures", "189 € TTC", "#2D7A4F", "#1F5036",
-         "M12 2.69l5.66 5.66a8 8 0 11-11.32 0z"),
+         "M12 2.69l5.66 5.66a8 8 0 11-11.32 0z", "3"),
         ("Débouchage", "Issy", "Colonne PVC immeuble bouchée 4e étage",
          "Hydrocurage 200 bar + inspection caméra. Recommandation préventive transmise au syndic.",
          "3 heures", "389 € TTC", "#C68A1A", "#8E6212",
-         "M14.7 6.3l3 3M3 21l3.5-1 11-11-2.5-2.5-11 11L3 21z"),
+         "M14.7 6.3l3 3M3 21l3.5-1 11-11-2.5-2.5-11 11L3 21z", "4"),
         ("Cuisine", "Vincennes", "Refonte plomberie cuisine ouverte",
          "Création arrivée + évacuation lave-vaisselle, pose mitigeur Grohe, robinet filtrant. Carrelage refait.",
          "5 jours", "2 290 € TTC", "#6A4C93", "#4A2D6E",
-         "M3 9h18v12H3zM6 9V5h12v4"),
+         "M3 9h18v12H3zM6 9V5h12v4", "5"),
         ("Bureaux", "Neuilly", "Rénovation bloc sanitaire ERP",
          "Dépose 4 WC suspendus, pose Geberit Sigma + lavabos automatiques. Conformité PMR.",
          "10 jours", "12 800 € HT", "#14110D", "#2A2520",
-         "M3 12h18M3 6h18M3 18h18"),
+         "M3 12h18M3 6h18M3 18h18", "6"),
     ]) + """
     </div>
   </div>

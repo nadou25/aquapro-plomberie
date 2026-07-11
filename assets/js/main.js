@@ -9,6 +9,14 @@
     btn.style.display = 'none';
   });
 
+  // ============== Compact header on scroll ==============
+  const siteHeader = document.querySelector('.site-header');
+  const updateHeader = () => {
+    if (siteHeader) siteHeader.classList.toggle('is-scrolled', window.scrollY > 24);
+  };
+  updateHeader();
+  window.addEventListener('scroll', updateHeader, { passive: true });
+
   // ============== Mobile nav ==============
   const navToggle = document.querySelector('[data-nav-toggle]');
   const mobileNav = document.querySelector('[data-mobile-nav]');
@@ -43,12 +51,19 @@
   const heroVideo = document.getElementById('hero-video');
   if (heroVideo) {
     const showVideo = () => heroVideo.classList.add('is-ready');
-    if (heroVideo.readyState >= 3) {
-      showVideo();
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const compactViewport = window.matchMedia('(max-width: 620px)').matches;
+    const saveData = Boolean(navigator.connection && navigator.connection.saveData);
+
+    if (!reduceMotion && !compactViewport && !saveData) {
+      heroVideo.play().catch(showVideo);
+      if (heroVideo.readyState >= 3) showVideo();
+      else {
+        heroVideo.addEventListener('canplay', showVideo, { once: true });
+        heroVideo.addEventListener('playing', showVideo, { once: true });
+      }
     } else {
-      heroVideo.addEventListener('canplay', showVideo, { once: true });
-      heroVideo.addEventListener('playing', showVideo, { once: true });
-      setTimeout(showVideo, 1500);
+      showVideo();
     }
   }
 

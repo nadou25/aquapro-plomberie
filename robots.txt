@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /_partials/
 
-Sitemap: https://aquapro-plomberie.fr/sitemap.xml
+Sitemap: https://aquapro.clicboost.fr/sitemap.xml
